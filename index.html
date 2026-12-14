@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSafe - Stay Smart, Stay Safe Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <h2 class="logo">CyberSafe</h2>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#learn">Learn</a>
+                <a href="#quiz">Quiz</a>
+                <a href="#challenge">Challenge</a>
+                <a href="#password-checker">Password Checker</a>
+                <a href="#resources">Resources</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <h1>Stay Smart. Stay Safe Online.</h1>
+        <p>
+            Learn how to protect yourself from online threats
+            and become a responsible digital citizen.
+        </p>
+        <a href="#learn" class="hero-btn">Start Learning</a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <h2>About CyberSafe</h2>
+        <p>
+            CyberSafe is an educational website that helps students
+            understand online safety, protect personal information
+            and identify common cyber threats.
+        </p>
+    </section>
+
+    <!-- Learn Section -->
+    <section class="learn-section" id="learn">
+        <div class="section-heading">
+            <h2>Learn Cyber Safety</h2>
+            <p>Explore important online safety topics.</p>
+        </div>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>🔐 Password Safety</h3>
+                <p>Learn how to create strong and secure passwords.</p>
+                <a href="#password">Learn More</a>
+            </div>
+
+            <div class="card">
+                <h3>🎣 Phishing Awareness</h3>
+                <p>Identify fake messages, links and online scams.</p>
+                <a href="#phishing">Learn More</a>
+            </div>
+
+            <div class="card">
+                <h3>🔒 Online Privacy</h3>
+                <p>Understand how to protect your personal information.</p>
+                <a href="#privacy">Learn More</a>
+            </div>
+
+            <div class="card">
+                <h3>💜 Cyberbullying Awareness</h3>
+                <p>Learn how to respond to online bullying safely.</p>
+                <a href="#bullying">Learn More</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Learning Details -->
+    <section class="learning-details" id="password">
+        <h2>🔐 Password Safety</h2>
+        <p>
+            Use long, unique passwords for different accounts.
+            Never share your passwords or OTPs with others.
+        </p>
+    </section>
+
+    <section class="learning-details" id="phishing">
+        <h2>🎣 Phishing Awareness</h2>
+        <p>
+            Phishing is a trick used to steal personal information
+            through fake emails, messages or websites.
+            Avoid suspicious links and verify the sender.
+        </p>
+    </section>
+
+    <section class="learning-details" id="privacy">
+        <h2>🔒 Online Privacy</h2>
+        <p>
+            Avoid sharing personal details publicly.
+            Check privacy settings and think before posting online.
+        </p>
+    </section>
+
+    <section class="learning-details" id="bullying">
+        <h2>💜 Cyberbullying Awareness</h2>
+        <p>
+            Cyberbullying means using digital platforms to hurt
+            or harass someone. Save evidence, block the person
+            and report the behaviour to a trusted adult or platform.
+        </p>
+    </section>
+
+    <!-- Original Quiz Section -->
+    <section class="quiz-section" id="quiz">
+        <div class="section-heading">
+            <h2>🧠 Cyber Safety Quiz</h2>
+            <p>Test your cyber safety knowledge!</p>
+        </div>
+
+        <div class="quiz-box">
+
+            <div class="quiz-info">
+                <p id="questionNumber">Question 1</p>
+                <p id="score">Score: 0</p>
+            </div>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+
+            <h3 id="question">Loading question...</h3>
+
+            <div id="answers"></div>
+
+            <p id="feedback"></p>
+
+            <button id="nextBtn">Next</button>
+
+        </div>
+    </section>
+
+    <!-- Phishing Challenge -->
+    <section class="challenge-section" id="challenge">
+        <div class="section-heading">
+            <h2>🎯 Phishing Challenge</h2>
+            <p>Can you identify suspicious online messages?</p>
+        </div>
+
+        <div class="challenge-box">
+
+            <p id="challengeNumber">Question 1 of 5</p>
+
+            <h3 id="challengeQuestion">Loading question...</h3>
+
+            <div id="challengeAnswers" class="challenge-answers"></div>
+
+            <p id="challengeFeedback"></p>
+
+            <button id="challengeNextBtn" class="challenge-next" disabled>
+                Next Question
+            </button>
+
+            <p id="challengeScore">Score: 0</p>
+
+        </div>
+    </section>
+
+    <!-- Password Strength Checker -->
+    <section class="password-section" id="password-checker">
+
+        <div class="section-heading">
+            <h2>🔐 Password Strength Checker</h2>
+            <p>Try a sample password and learn how to make it stronger.</p>
+        </div>
+
+        <div class="password-box">
+
+            <label for="passwordInput">
+                Enter a sample password:
+            </label>
+
+            <input
+                type="password"
+                id="passwordInput"
+                placeholder="Try an example password"
+            >
+
+            <button id="checkPasswordBtn">
+                Check Strength
+            </button>
+
+            <p id="passwordResult">
+                Your result will appear here.
+            </p>
+
+            <p id="passwordTips"></p>
+
+        </div>
+
+        <p>
+            Privacy note: This demo checks text in your browser.
+            Do not enter real passwords or OTPs.
+        </p>
+
+    </section>
+
+    <!-- Resources Section -->
+    <section class="resources-section" id="resources">
+        <div class="section-heading">
+            <h2>📚 Useful Cyber Safety Resources</h2>
+            <p>Explore these resources to learn more.</p>
+        </div>
+
+        <div class="resource-list">
+            <a href="https://www.cert-in.org.in/" target="_blank">
+                CERT-In – Indian Cyber Security
+            </a>
+
+            <a href="https://cybercrime.gov.in/" target="_blank">
+                National Cyber Crime Reporting Portal
+            </a>
+
+            <a href="https://www.unicef.org/" target="_blank">
+                UNICEF – Online Safety
+            </a>
+
+            <a href="https://ncert.nic.in/" target="_blank">
+                NCERT – Educational Resources
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 CyberSafe | Stay Smart, Stay Safe Online.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
